@@ -1,0 +1,16 @@
+/* Vislume · tokens da marca Mayron Simões em versão noturna */
+@font-face{font-family:"Montserrat Alternates";font-weight:500;font-display:swap;src:url(fontes/ma500.woff2) format("woff2")}
+@font-face{font-family:"Montserrat Alternates";font-weight:600;font-display:swap;src:url(fontes/ma600.woff2) format("woff2")}
+@font-face{font-family:"Montserrat Alternates";font-weight:700;font-display:swap;src:url(fontes/ma700.woff2) format("woff2")}
+@font-face{font-family:"Source Sans 3";font-weight:400;font-display:swap;src:url(fontes/ss400.woff2) format("woff2")}
+@font-face{font-family:"Source Sans 3";font-weight:600;font-display:swap;src:url(fontes/ss600.woff2) format("woff2")}
+:root{--noite:#0B1E3B;--fundo:#071630;--papel:#143256;--papel2:#1C4170;--tinta:#F6F1E7;--suave:#BDCCDE;--linha:rgba(143,188,196,.28);--luz:#F7AF2B;--coral:#EE6732;--rosa:#E0607F;--lilas:#C6A6CF;--agua:#78BFC0;--petroleo:#0B7189;--titulo:"Montserrat Alternates","Montserrat",system-ui,sans-serif;--texto:"Source Sans 3","Source Sans Pro",system-ui,sans-serif;--folha:26px 7px 26px 7px;--sombra:0 10px 22px -6px rgba(2,9,26,.6),inset 0 1px 0 rgba(255,255,255,.09)}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{color:var(--tinta);font:400 17px/1.5 var(--texto);-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+h1,h2,h3,h4{font-family:var(--titulo);font-weight:700;line-height:1.15;margin:0;text-wrap:balance}
+p{margin:0}button,input,textarea,select{font:inherit;color:inherit}button{cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--luz);outline-offset:2px}h1:focus,h2:focus{outline:0}
+.ic{width:24px;height:24px;flex:none;display:block}.simb{display:block;height:auto}.fig{display:block;height:auto}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
